@@ -1,0 +1,5 @@
+8bc4d14ea6eed08e2cd03769a97359696671e6f799b39e7b8c4f9b130345449e  RedwoodAuthority.lean
+6403469f2e4931e3901f0ea4cb4367ae1077da812f831c00aa40f2ae4b553605  RedwoodTV.lean
+# the same files before the header comments were edited (as printed in the preprint):
+# bab86abc5a6dafe625283dd3261323575127a047e2ab4f3539a08d9f74a3803b  RedwoodAuthority.lean
+# 9c84b8c68bdf684062783d4ad8d888efda000480c65472ac3942b98daa1157d7  RedwoodTV.lean
